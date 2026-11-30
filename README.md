@@ -20,7 +20,9 @@
 استنساخ المشروع:
 
 git clone https://github.com/Solimansorks/simple-contact-form-with-validetion
-cd contact-us
+cd simple-contact-form-with-validetion
+unzip contactform.zip
+cd contactform
 
 تثبيت التبعيات:
 
@@ -82,4 +84,3 @@ database/
 
 👨‍💻 المطور
 تم تطوير هذا المشروع بالكامل بواسطة Mohamed Soliman باستخدام Laravel.
-
